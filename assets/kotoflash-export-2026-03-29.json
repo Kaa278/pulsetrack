@@ -1,0 +1,428 @@
+[
+  {
+    "word": "watashi",
+    "meaning": "saya",
+    "id": "id-001",
+    "createdAt": 1774680000001
+  },
+  {
+    "word": "anata",
+    "meaning": "kamu",
+    "id": "id-002",
+    "createdAt": 1774680000002
+  },
+  {
+    "word": "tomodachi",
+    "meaning": "teman",
+    "id": "id-003",
+    "createdAt": 1774680000003
+  },
+  {
+    "word": "sensei",
+    "meaning": "guru",
+    "id": "id-004",
+    "createdAt": 1774680000004
+  },
+  {
+    "word": "gakusei",
+    "meaning": "mahasiswa / pelajar",
+    "id": "id-005",
+    "createdAt": 1774680000005
+  },
+  {
+    "word": "hito",
+    "meaning": "orang",
+    "id": "id-006",
+    "createdAt": 1774680000006
+  },
+  {
+    "word": "enjinia",
+    "meaning": "insinyur / engineer",
+    "id": "id-007",
+    "createdAt": 1774680000007
+  },
+  {
+    "word": "dare",
+    "meaning": "siapa",
+    "id": "id-008",
+    "createdAt": 1774680000008
+  },
+  {
+    "word": "hon",
+    "meaning": "buku",
+    "id": "id-009",
+    "createdAt": 1774680000009
+  },
+  {
+    "word": "kaban",
+    "meaning": "tas",
+    "id": "id-010",
+    "createdAt": 1774680000010
+  },
+  {
+    "word": "kuruma",
+    "meaning": "mobil",
+    "id": "id-011",
+    "createdAt": 1774680000011
+  },
+  {
+    "word": "jitensha",
+    "meaning": "sepeda",
+    "id": "id-012",
+    "createdAt": 1774680000012
+  },
+  {
+    "word": "enpitsu",
+    "meaning": "pensil",
+    "id": "id-013",
+    "createdAt": 1774680000013
+  },
+  {
+    "word": "pen",
+    "meaning": "pulpen",
+    "id": "id-014",
+    "createdAt": 1774680000014
+  },
+  {
+    "word": "nooto",
+    "meaning": "buku tulis",
+    "id": "id-015",
+    "createdAt": 1774680000015
+  },
+  {
+    "word": "tokei",
+    "meaning": "jam",
+    "id": "id-016",
+    "createdAt": 1774680000016
+  },
+  {
+    "word": "denwa",
+    "meaning": "telepon",
+    "id": "id-017",
+    "createdAt": 1774680000017
+  },
+  {
+    "word": "kamera",
+    "meaning": "kamera",
+    "id": "id-018",
+    "createdAt": 1774680000018
+  },
+  {
+    "word": "eiga",
+    "meaning": "film",
+    "id": "id-019",
+    "createdAt": 1774680000019
+  },
+  {
+    "word": "tegami",
+    "meaning": "surat",
+    "id": "id-020",
+    "createdAt": 1774680000020
+  },
+  {
+    "word": "gakkou",
+    "meaning": "sekolah",
+    "id": "id-021",
+    "createdAt": 1774680000021
+  },
+  {
+    "word": "ie / uchi",
+    "meaning": "rumah",
+    "id": "id-022",
+    "createdAt": 1774680000022
+  },
+  {
+    "word": "eki",
+    "meaning": "stasiun",
+    "id": "id-023",
+    "createdAt": 1774680000023
+  },
+  {
+    "word": "mise",
+    "meaning": "toko",
+    "id": "id-024",
+    "createdAt": 1774680000024
+  },
+  {
+    "word": "heya",
+    "meaning": "kamar",
+    "id": "id-025",
+    "createdAt": 1774680000025
+  },
+  {
+    "word": "umi",
+    "meaning": "laut",
+    "id": "id-026",
+    "createdAt": 1774680000026
+  },
+  {
+    "word": "kyoushitsu",
+    "meaning": "kelas",
+    "id": "id-027",
+    "createdAt": 1774680000027
+  },
+  {
+    "word": "doko",
+    "meaning": "di mana",
+    "id": "id-028",
+    "createdAt": 1774680000028
+  },
+  {
+    "word": "nihon",
+    "meaning": "Jepang",
+    "id": "id-029",
+    "createdAt": 1774680000029
+  },
+  {
+    "word": "indoneshia",
+    "meaning": "Indonesia",
+    "id": "id-030",
+    "createdAt": 1774680000030
+  },
+  {
+    "word": "nihongo",
+    "meaning": "bahasa Jepang",
+    "id": "id-031",
+    "createdAt": 1774680000031
+  },
+  {
+    "word": "eigo",
+    "meaning": "bahasa Inggris",
+    "id": "id-032",
+    "createdAt": 1774680000032
+  },
+  {
+    "word": "gohan",
+    "meaning": "nasi / makanan",
+    "id": "id-033",
+    "createdAt": 1774680000033
+  },
+  {
+    "word": "mizu",
+    "meaning": "air",
+    "id": "id-034",
+    "createdAt": 1774680000034
+  },
+  {
+    "word": "ocha",
+    "meaning": "teh",
+    "id": "id-035",
+    "createdAt": 1774680000035
+  },
+  {
+    "word": "pan",
+    "meaning": "roti",
+    "id": "id-036",
+    "createdAt": 1774680000036
+  },
+  {
+    "word": "tamago",
+    "meaning": "telur",
+    "id": "id-037",
+    "createdAt": 1774680000037
+  },
+  {
+    "word": "ikimasu",
+    "meaning": "pergi",
+    "id": "id-038",
+    "createdAt": 1774680000038
+  },
+  {
+    "word": "kimasu",
+    "meaning": "datang",
+    "id": "id-039",
+    "createdAt": 1774680000039
+  },
+  {
+    "word": "kaerimasu",
+    "meaning": "pulang",
+    "id": "id-040",
+    "createdAt": 1774680000040
+  },
+  {
+    "word": "yomimasu",
+    "meaning": "membaca",
+    "id": "id-041",
+    "createdAt": 1774680000041
+  },
+  {
+    "word": "tabemasu",
+    "meaning": "makan",
+    "id": "id-042",
+    "createdAt": 1774680000042
+  },
+  {
+    "word": "nomimasu",
+    "meaning": "minum",
+    "id": "id-043",
+    "createdAt": 1774680000043
+  },
+  {
+    "word": "mimasu",
+    "meaning": "melihat / menonton",
+    "id": "id-044",
+    "createdAt": 1774680000044
+  },
+  {
+    "word": "kikimasu",
+    "meaning": "mendengar / bertanya",
+    "id": "id-045",
+    "createdAt": 1774680000045
+  },
+  {
+    "word": "hanashimasu",
+    "meaning": "berbicara",
+    "id": "id-046",
+    "createdAt": 1774680000046
+  },
+  {
+    "word": "benkyou shimasu",
+    "meaning": "belajar",
+    "id": "id-047",
+    "createdAt": 1774680000047
+  },
+  {
+    "word": "kaimasu",
+    "meaning": "membeli",
+    "id": "id-048",
+    "createdAt": 1774680000048
+  },
+  {
+    "word": "kakimasu",
+    "meaning": "menulis",
+    "id": "id-049",
+    "createdAt": 1774680000049
+  },
+  {
+    "word": "ookii",
+    "meaning": "besar",
+    "id": "id-050",
+    "createdAt": 1774680000050
+  },
+  {
+    "word": "chiisai",
+    "meaning": "kecil",
+    "id": "id-051",
+    "createdAt": 1774680000051
+  },
+  {
+    "word": "takai",
+    "meaning": "mahal / tinggi",
+    "id": "id-052",
+    "createdAt": 1774680000052
+  },
+  {
+    "word": "yasui",
+    "meaning": "murah",
+    "id": "id-053",
+    "createdAt": 1774680000053
+  },
+  {
+    "word": "atarashii",
+    "meaning": "baru",
+    "id": "id-054",
+    "createdAt": 1774680000054
+  },
+  {
+    "word": "furui",
+    "meaning": "lama",
+    "id": "id-055",
+    "createdAt": 1774680000055
+  },
+  {
+    "word": "kore",
+    "meaning": "ini",
+    "id": "id-056",
+    "createdAt": 1774680000056
+  },
+  {
+    "word": "sore",
+    "meaning": "itu (dekat lawan bicara)",
+    "id": "id-057",
+    "createdAt": 1774680000057
+  },
+  {
+    "word": "are",
+    "meaning": "itu (jauh)",
+    "id": "id-058",
+    "createdAt": 1774680000058
+  },
+  {
+    "word": "dore",
+    "meaning": "yang mana",
+    "id": "id-059",
+    "createdAt": 1774680000059
+  },
+  {
+    "word": "nani",
+    "meaning": "apa",
+    "id": "id-060",
+    "createdAt": 1774680000060
+  },
+  {
+    "word": "sono",
+    "meaning": "itu (menjelaskan benda)",
+    "id": "id-061",
+    "createdAt": 1774680000061
+  },
+  {
+    "word": "wa (は)",
+    "meaning": "penanda topik",
+    "id": "id-062",
+    "createdAt": 1774680000062
+  },
+  {
+    "word": "wo (を)",
+    "meaning": "penanda objek",
+    "id": "id-063",
+    "createdAt": 1774680000063
+  },
+  {
+    "word": "no (の)",
+    "meaning": "kepunyaan / penghubung",
+    "id": "id-064",
+    "createdAt": 1774680000064
+  },
+  {
+    "word": "desu (です)",
+    "meaning": "adalah",
+    "id": "id-065",
+    "createdAt": 1774680000065
+  },
+  {
+    "word": "ja arimasen (じゃありません)",
+    "meaning": "bukan",
+    "id": "id-066",
+    "createdAt": 1774680000066
+  },
+  {
+    "word": "de (で)",
+    "meaning": "di (tempat aktivitas)",
+    "id": "id-067",
+    "createdAt": 1774680000067
+  },
+  {
+    "word": "ni (に)",
+    "meaning": "ke / di (tujuan / waktu)",
+    "id": "id-068",
+    "createdAt": 1774680000068
+  },
+  {
+    "word": "e (へ)",
+    "meaning": "ke (arah)",
+    "id": "id-069",
+    "createdAt": 1774680000069
+  },
+  {
+    "word": "ga (が)",
+    "meaning": "penanda subjek",
+    "id": "id-070",
+    "createdAt": 1774680000070
+  },
+  {
+    "word": "ka (か)",
+    "meaning": "penanda tanya",
+    "id": "id-071",
+    "createdAt": 1774680000071
+  }
+]
